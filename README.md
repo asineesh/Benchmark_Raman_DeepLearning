@@ -64,6 +64,8 @@ The default value for these arguments are the optimal hyperparameters that we ob
 ## Evaluation 
 To compute test accuracy and macro F1 score aggregated across runs, execute the corresponding evaluation notebooks located in `results/analysis/acc_calc/trained_models/`. <br> <br>
 Ensure that the paths to the trained model checkpoints are updated appropriately before running the notebooks.
+<br>
+The trained models and logs that we generated can be found at https://doi.org/10.5281/zenodo.19701494. 
 
 ## Citations
 <ol>
