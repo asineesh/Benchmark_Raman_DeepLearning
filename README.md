@@ -74,7 +74,7 @@ This repository can be extended to evaluate new Raman spectra classifiers under 
 Add the model implementation to the `models/` directory. 
 
 ### 2. Create the training scripts
-To evaluate the new model on an existing dataset, copy the training script of the closest existing model from:
+To evaluate the new model on an existing dataset, copy the training script of the closest existing model from the corresponding dataset directories in:
 ```bash
 train/hyperparameter_tuning/
 train/final_multi_run/
