@@ -67,6 +67,24 @@ Ensure that the paths to the trained model checkpoints are updated appropriately
 <br>
 The trained models and logs that we generated can be found at https://doi.org/10.5281/zenodo.19701494. 
 
+## Adding a New Model
+This repository can be extended to evaluate new Raman spectra classifiers under the same training and evaluation protocol used in the paper.
+
+### 1. Implement the model
+Add the model implementation to the `models/` directory. 
+
+### 2. Create the training scripts
+To evaluate the new model on an existing dataset, copy the training script of the closest existing model from:
+```bash
+train/hyperparameter_tuning/
+train/final_multi_run/
+```
+### 3. Evaluate the new model
+
+After adding the new model and creating the corresponding training scripts, use the same workflow described above for the implemented models: run hyperparameter tuning, perform the final five-run evaluation using the selected hyperparameters, and compute the test accuracy and macro-F1 score using the notebooks in `results/analysis/acc_calc/`.
+
+The earlier sections of this README provide example commands for each of these steps.
+
 ## Citations
 <ol>
   <li>Berlanga, Genesis, Quentin Williams, and Nathan Temiquel. "Convolutional neural networks as a tool for Raman spectral mineral classification under low signal, dusty Mars conditions." Earth and Space Science 9.10 (2022): e2021EA002125.</li>
