@@ -96,3 +96,14 @@ The earlier sections of this README provide example commands for each of these s
   <li>Liu, Bo, et al. "Classification of deep-sea cold seep bacteria by transformer combined with Raman spectroscopy." Scientific Reports 13.1 (2023): 3240.</li>
   <li>Koyun, Onur Can, et al. "RamanFormer: A transformer-based quantification approach for Raman mixture components." ACS omega 9.22 (2024): 23241-23251.</li>
 </ol>
+
+## Citation
+If you find this repository useful, please consider giving a star :star: and citation :t-rex::
+```
+@article{sineesh2026benchmarking,
+  title={Benchmarking Deep Learning Models for Raman Spectroscopy Across Open-Source Datasets},
+  author={Sineesh, Adithya and Kamsali, Akshita Ramya},
+  journal={Digital Discovery},
+  year={2026}
+}
+```
