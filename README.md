@@ -98,7 +98,7 @@ The earlier sections of this README provide example commands for each of these s
 </ol>
 
 ## Citation
-If you find this repository useful, please consider giving a star :star: and citation :t-rex::
+If you find this repository useful, please consider giving a star :star: and citation:
 ```
 @article{sineesh2026benchmarking,
   title={Benchmarking Deep Learning Models for Raman Spectroscopy Across Open-Source Datasets},
